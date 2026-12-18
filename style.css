@@ -1,0 +1,183 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f5;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Header */
+
+header {
+    background: #185c45;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main container */
+
+.container {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Search section */
+
+.search-section {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 35px;
+}
+
+.search-section h2 {
+    color: #185c45;
+    margin-bottom: 10px;
+}
+
+.search-section p {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    max-width: 600px;
+    margin: auto;
+}
+
+input {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    min-width: 0;
+}
+
+input:focus {
+    outline: 2px solid #185c45;
+}
+
+button {
+    background: #185c45;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #104331;
+}
+
+/* Search message */
+
+.status-message {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e9f4ee;
+    color: #185c45;
+    border-radius: 7px;
+    font-weight: bold;
+    min-height: 45px;
+}
+
+/* Book collection */
+
+.library-section h2 {
+    color: #185c45;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.book-card {
+    background: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+.book-card span {
+    font-size: 35px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.book-card h3 {
+    color: #333;
+    font-size: 16px;
+}
+
+/* Footer */
+
+footer {
+    background: #185c45;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+/* Responsive design */
+
+@media (max-width: 650px) {
+
+    .book-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
